@@ -66,7 +66,8 @@ const generators = pages.filter((p) => /-generator\.html$/.test(p));
 const NOT_LINKED_FROM_HOMEPAGE = new Set([
   'whatsapp-channel-qr-code-generator.html',
   'apple-music-qr-code-generator.html',
-  'linktree-qr-code-generator.html'
+  'linktree-qr-code-generator.html',
+  'facebook-page-qr-code-generator.html'
 ]);
 
 for (const rel of pages) {
