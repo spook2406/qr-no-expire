@@ -56,7 +56,8 @@ const PAGES = {
     ['fill', '#play-url', 'https://play.google.com/store/apps/details?id=com.example.app']
   ],
   'apple-music-qr-code-generator.html': [['fill', '#apple-music-url', 'https://music.apple.com/us/album/1524801260']],
-  'linktree-qr-code-generator.html': [['fill', '#linktree-url', 'https://linktr.ee/yourusername']]
+  'linktree-qr-code-generator.html': [['fill', '#linktree-url', 'https://linktr.ee/yourusername']],
+  'facebook-page-qr-code-generator.html': [['fill', '#facebook-url', 'https://www.facebook.com/JaspersMarket']]
 };
 
 // Pages whose preview is not the single #qr-canvas / #download-png / #download-svg set.
