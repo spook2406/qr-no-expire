@@ -60,15 +60,9 @@ for (const url of new Set(dupes)) problems.push('sitemap.xml: duplicate entry ' 
 const index = read('index.html');
 const generators = pages.filter((p) => /-generator\.html$/.test(p));
 
-// Preview-only generators stay out of already-live pages, including the
-// homepage, so production does not link to a URL that is not released yet.
-// Remove a slug from this set when that page is linked from index.html.
-const NOT_LINKED_FROM_HOMEPAGE = new Set([
-  'whatsapp-channel-qr-code-generator.html',
-  'apple-music-qr-code-generator.html',
-  'linktree-qr-code-generator.html',
-  'facebook-page-qr-code-generator.html'
-]);
+// Preview-only generators stay out of the homepage until that page is linked
+// from index.html. The set is empty: every current generator is linked.
+const NOT_LINKED_FROM_HOMEPAGE = new Set([]);
 
 for (const rel of pages) {
   const html = read(rel);

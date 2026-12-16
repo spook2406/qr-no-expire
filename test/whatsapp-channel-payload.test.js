@@ -320,7 +320,8 @@ test('page, sitemap, and already-live pages meet the WhatsApp Channel contract',
   assert.match(payloadJs, /No user-agent routing/);
   assert.equal(fs.existsSync(path.join(root, 'apple-music-qr-code-generator.html')), true);
 
-  assert.doesNotMatch(index, /whatsapp-channel-qr-code-generator/);
+  assert.equal((index.match(/href="whatsapp-channel-qr-code-generator\.html"/g) || []).length, 1);
+  assert.match(index, /<li><a href="whatsapp-channel-qr-code-generator\.html">WhatsApp Channel QR<\/a> —/);
   assert.doesNotMatch(clickPage, /whatsapp-channel-qr-code-generator/);
   assert.doesNotMatch(youtubePage, /whatsapp-channel-qr-code-generator/);
   assert.doesNotMatch(linkedinPage, /whatsapp-channel-qr-code-generator/);

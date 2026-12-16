@@ -355,11 +355,12 @@ test('page, sitemap, and already-live pages meet the Linktree preview contract',
   assert.doesNotMatch(payloadJs, /userAgent|fetch\s*\(/);
   assert.match(pageJs, /QRCode\.toCanvas\(canvas, built\.payload/);
   assert.match(payloadJs, /No user-agent routing/);
-  assert.match(check, /'linktree-qr-code-generator\.html'/);
-  assert.match(check, /'apple-music-qr-code-generator\.html'/);
-  assert.match(check, /'whatsapp-channel-qr-code-generator\.html'/);
+  assert.doesNotMatch(check, /'linktree-qr-code-generator\.html'/);
+  assert.doesNotMatch(check, /'apple-music-qr-code-generator\.html'/);
+  assert.doesNotMatch(check, /'whatsapp-channel-qr-code-generator\.html'/);
 
-  assert.doesNotMatch(index, /linktree-qr-code-generator/);
+  assert.equal((index.match(/href="linktree-qr-code-generator\.html"/g) || []).length, 1);
+  assert.match(index, /<li><a href="linktree-qr-code-generator\.html">Linktree QR<\/a> —/);
   assert.doesNotMatch(vcardPage, /linktree-qr-code-generator/);
   assert.doesNotMatch(linkedinPage, /linktree-qr-code-generator/);
   assert.doesNotMatch(whatsappPage, /linktree-qr-code-generator/);
