@@ -415,10 +415,13 @@ test('page, sitemap, and already-live pages meet the Facebook Page preview contr
   assert.doesNotMatch(page, /<img[^>]+facebook/i);
   assert.doesNotMatch(pageJs, /userAgent|navigator\.platform|fetch\s*\(/);
   assert.doesNotMatch(payloadJs, /userAgent|fetch\s*\(/);
-  assert.match(check, /'facebook-page-qr-code-generator\.html'/);
-  assert.match(check, /'linktree-qr-code-generator\.html'/);
+  assert.doesNotMatch(check, /'facebook-page-qr-code-generator\.html'/);
+  assert.doesNotMatch(check, /'linktree-qr-code-generator\.html'/);
 
-  assert.doesNotMatch(index, /facebook-page-qr-code-generator/);
+  const guidesIndex = fs.readFileSync(path.join(root, 'guides/index.html'), 'utf8');
+  assert.equal((index.match(/href="facebook-page-qr-code-generator\.html"/g) || []).length, 1);
+  assert.match(index, /<li><a href="facebook-page-qr-code-generator\.html">Facebook Page QR<\/a> —/);
+  assert.match(guidesIndex, /<a href="\.\.\/facebook-page-qr-code-generator\.html">Facebook Page QR generator<\/a>/);
   assert.doesNotMatch(vcardPage, /facebook-page-qr-code-generator/);
   assert.doesNotMatch(linkedinPage, /facebook-page-qr-code-generator/);
   assert.doesNotMatch(whatsappPage, /facebook-page-qr-code-generator/);

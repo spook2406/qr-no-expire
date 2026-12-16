@@ -264,9 +264,10 @@ test('page, sitemap, and already-live pages meet the Apple Music preview contrac
   assert.doesNotMatch(payloadJs, /userAgent|fetch\s*\(/);
   assert.match(pageJs, /QRCode\.toCanvas\(canvas, built\.payload/);
   assert.match(payloadJs, /No user-agent routing/);
-  assert.match(check, /'apple-music-qr-code-generator\.html'/);
+  assert.doesNotMatch(check, /'apple-music-qr-code-generator\.html'/);
 
-  assert.doesNotMatch(index, /apple-music-qr-code-generator/);
+  assert.equal((index.match(/href="apple-music-qr-code-generator\.html"/g) || []).length, 1);
+  assert.match(index, /<li><a href="apple-music-qr-code-generator\.html">Apple Music QR<\/a> —/);
   assert.doesNotMatch(spotifyPage, /apple-music-qr-code-generator/);
   assert.doesNotMatch(youtubePage, /apple-music-qr-code-generator/);
   assert.doesNotMatch(whatsappPage, /apple-music-qr-code-generator/);
