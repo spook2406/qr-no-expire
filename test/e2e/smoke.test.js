@@ -58,7 +58,8 @@ const PAGES = {
   'apple-music-qr-code-generator.html': [['fill', '#apple-music-url', 'https://music.apple.com/us/album/1524801260']],
   'linktree-qr-code-generator.html': [['fill', '#linktree-url', 'https://linktr.ee/yourusername']],
   'facebook-page-qr-code-generator.html': [['fill', '#facebook-url', 'https://www.facebook.com/JaspersMarket']],
-  'github-qr-code-generator.html': [['fill', '#github-url', 'https://github.com/octocat/Hello-World']]
+  'github-qr-code-generator.html': [['fill', '#github-url', 'https://github.com/octocat/Hello-World']],
+  'twitch-qr-code-generator.html': [['fill', '#twitch-url', 'https://www.twitch.tv/ninja']]
 };
 
 // Pages whose preview is not the single #qr-canvas / #download-png / #download-svg set.
