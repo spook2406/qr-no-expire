@@ -368,7 +368,8 @@ test('existing sitemap entries keep their loc, lastmod, changefreq, and priority
     'https://qrstatic.app/apple-music-qr-code-generator.html|2026-11-25|weekly|0.9',
     'https://qrstatic.app/linktree-qr-code-generator.html|2026-11-28|weekly|0.9',
     'https://qrstatic.app/facebook-page-qr-code-generator.html|2026-11-29|weekly|0.9',
-    'https://qrstatic.app/github-qr-code-generator.html|2026-12-21|weekly|0.9'
+    'https://qrstatic.app/github-qr-code-generator.html|2026-12-21|weekly|0.9',
+    'https://qrstatic.app/twitch-qr-code-generator.html|2026-12-25|weekly|0.9'
   ];
   assert.deepEqual(rest.map(function (block) {
     const loc = (block.match(/<loc>([^<]+)<\/loc>/) || [])[1];
