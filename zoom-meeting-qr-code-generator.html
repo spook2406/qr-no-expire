@@ -12,12 +12,12 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Zoom Meeting QR Code Generator (Link) | QRStatic</title>
-<meta name="description" content="Free browser-only Zoom join-URL QR; keeps the meeting password query (pwd) when present; static, never expires on our side; PNG + SVG; no signup; not official Zoom. Do not post password-containing links in uncontrolled public places.">
+<title>Zoom Meeting QR Code Generator — Free Join Link QR</title>
+<meta name="description" content="Static QR for a Zoom join link, made in your browser. Keeps ?pwd= when present. Not official Zoom. Don’t post a password link in uncontrolled public places.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://qrstatic.app/zoom-meeting-qr-code-generator.html">
-<meta property="og:title" content="Free Zoom Meeting QR Code Generator (Link) | QRStatic">
-<meta property="og:description" content="Create a static Zoom meeting join QR in your browser. Keeps ?pwd= when present. No signup. PNG + SVG. Not Zoom official. Do not publicly post password-containing join links in uncontrolled places.">
+<meta property="og:title" content="Zoom Meeting QR Code Generator — Free Join Link QR">
+<meta property="og:description" content="Static QR for a Zoom join link, made in your browser. Keeps ?pwd= when present. Not official Zoom. Don’t post a password link in uncontrolled public places.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://qrstatic.app/zoom-meeting-qr-code-generator.html">
 <link rel="stylesheet" href="css/style.css">
@@ -29,11 +29,12 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"Do Zoom meeting QR codes expire?","acceptedAnswer":{"@type":"Answer","text":"If the meeting is deleted, ends as a scheduled event that is no longer joinable, or the password changes, the static QR stops working. We do not host a short link—the QR just encodes the URL. The QR itself does not expire on our side."}},
-    {"@type":"Question","name":"Does this tool keep the Zoom meeting password (?pwd=)?","acceptedAnswer":{"@type":"Answer","text":"Yes. When your join URL includes ?pwd=, we keep that password query on the encoded URL. Tracking params like utm_* are stripped; pwd is never stripped. If the URL includes a password, do not publicly post that QR or link in uncontrolled places."}},
-    {"@type":"Question","name":"Is this an official Zoom tool?","acceptedAnswer":{"@type":"Answer","text":"No. QRStatic is not affiliated with Zoom Video Communications. Use only meeting links you have the right to share."}},
-    {"@type":"Question","name":"Is my Zoom join URL uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. Normalization and QR generation run in your browser. Links are not uploaded to our servers and we do not create dynamic short links."}},
-    {"@type":"Question","name":"Can a Zoom QR bypass waiting rooms or authentication?","acceptedAnswer":{"@type":"Answer","text":"No. Encoding the join URL does not bypass Zoom’s own controls. Meeting hosts may still use waiting rooms or authentication."}}
+    {"@type":"Question","name":"Do Zoom meeting QR codes expire?","acceptedAnswer":{"@type":"Answer","text":"If the meeting is deleted, ends as a scheduled event that is no longer joinable, or the password changes, the static QR stops working. We do not host a short link—the QR just encodes the URL you pasted. The QR itself does not expire on our side. “Never expires” here only means this site does not host a short link; the meeting itself can still end. See QR codes that never expire."}},
+    {"@type":"Question","name":"Does this Zoom QR expire on our side?","acceptedAnswer":{"@type":"Answer","text":"A static payload does not expire because of a generator trial—the URL lives in the image. Zoom still controls whether the meeting remains joinable."}},
+    {"@type":"Question","name":"Is the meeting password kept?","acceptedAnswer":{"@type":"Answer","text":"Yes. When ?pwd= is present, we keep it on the encoded URL. Tracking params like utm_*, fbclid, and gclid are stripped; pwd is never stripped."}},
+    {"@type":"Question","name":"Is this an official Zoom tool?","acceptedAnswer":{"@type":"Answer","text":"No. QRStatic is not affiliated with Zoom Video Communications. Zoom® is a trademark of its respective owners."}},
+    {"@type":"Question","name":"Is my join URL uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. Everything runs in your browser. We do not upload URLs or mint dynamic short links. No signup, watermark, or trial."}},
+    {"@type":"Question","name":"How do I make a QR code for a Zoom meeting?","acceptedAnswer":{"@type":"Answer","text":"Copy the meeting join link, such as https://zoom.us/j/ followed by the meeting ID, or a regional host such as us02web.zoom.us. Paste that join URL into the generator on this page, check the preview, and download PNG or SVG. If the link contains ?pwd=, the QR keeps that password, so share the image only with invited attendees or in a controlled place. This page is not an official Zoom tool."}}
   ]
 }
 </script>
@@ -161,7 +162,7 @@
 
   <h2>FAQ</h2>
   <h3>Do Zoom meeting QR codes expire?</h3>
-  <p>If the meeting is deleted, ends as a scheduled event that is no longer joinable, or the password changes, the static QR stops working. <strong>We do not host a short link</strong>—the QR just encodes the URL you pasted. The QR itself does not expire on our side.</p>
+  <p>If the meeting is deleted, ends as a scheduled event that is no longer joinable, or the password changes, the static QR stops working. <strong>We do not host a short link</strong>—the QR just encodes the URL you pasted. The QR itself does not expire on our side. “Never expires” here only means this site does not host a short link; the meeting itself can still end. See <a href="guides/qr-code-that-never-expires.html">QR codes that never expire</a>.</p>
   <h3>Does this Zoom QR expire on our side?</h3>
   <p>A <strong>static</strong> payload does not expire because of a generator trial—the URL lives in the image. Zoom still controls whether the meeting remains joinable.</p>
   <h3>Is the meeting password kept?</h3>
@@ -170,6 +171,8 @@
   <p><strong>No.</strong> QRStatic is not affiliated with Zoom Video Communications. Zoom® is a trademark of its respective owners.</p>
   <h3>Is my join URL uploaded?</h3>
   <p>No. Everything runs in your browser. We do not upload URLs or mint dynamic short links. No signup, watermark, or trial.</p>
+  <h3>How do I make a QR code for a Zoom meeting?</h3>
+  <p>Copy the meeting join link, such as https://zoom.us/j/ followed by the meeting ID, or a regional host such as us02web.zoom.us. Paste that join URL into the generator on this page, check the preview, and download PNG or SVG. If the link contains ?pwd=, the QR keeps that password, so share the image only with invited attendees or in a controlled place. This page is not an official Zoom tool.</p>
 
   <hr>
   <p><strong>Next steps:</strong> <a href="teams-meeting-qr-code-generator.html">Microsoft Teams meeting QR</a> · <a href="google-meet-qr-code-generator.html">Google Meet QR</a> · <a href="calendar-event-qr-code-generator.html">Calendar event QR</a> · <a href="discord-qr-code-generator.html">Discord invite QR</a> · <a href="telegram-qr-code-generator.html">Telegram group/channel QR</a> · <a href="whatsapp-qr-code-generator.html">WhatsApp click-to-chat QR</a> · <a href="sms-qr-code-generator.html">SMS QR</a> · <a href="phone-call-qr-code-generator.html">Phone call / tel QR</a> · <a href="spotify-qr-code-generator.html">Spotify playlist QR</a> · <a href="location-qr-code-generator.html">Location / Maps QR</a> · <a href="totp-qr-code-generator.html">TOTP / 2FA QR</a> · <a href="email-qr-code-generator.html">Email / mailto QR</a> · <a href="wifi-qr-code-generator.html">WiFi QR</a> · <a href="vcard-qr-code-generator.html">vCard QR</a> · <a href="google-review-qr-code-generator.html">Google review QR</a> · <a href="guides/why-did-my-qr-code-stop-working.html">Why did my QR stop working?</a> · <a href="guides/static-vs-dynamic-qr.html">Static vs dynamic</a> · <a href="index.html">Homepage generator</a></p>
